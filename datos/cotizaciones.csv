@@ -1,0 +1,6 @@
+proyecto_id,cliente,producto,cantidad,precio_venta,costo_telas,costo_corte,costo_confeccion,costo_aplicaciones,costo_avios,costo_acabado
+P-001,Cliente Alfa SAC,Polo piqué bordado,1500,45000,15000,1500,9000,4500,1200,1800
+P-002,Cliente Beta SA,Casaca cortaviento,800,72000,28000,2400,14400,3600,4800,2400
+P-003,Cliente Gamma EIRL,Chaleco multibolsillo,1000,38000,12000,1200,7600,3800,1500,1100
+P-004,Cliente Delta SAC,Polo algodón serigrafiado,2500,25000,8000,800,5000,3000,500,700
+P-005,Cliente Épsilon SA,Uniforme operario,600,54000,18000,1800,10800,2700,2160,1620

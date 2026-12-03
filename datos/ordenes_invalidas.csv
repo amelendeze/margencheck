@@ -1,0 +1,8 @@
+nro_orden,tipo,fecha,proyecto_id,proveedor,partida,monto
+OC-2026-101,OC,2026-11-02,P-001,Textil Proveedor A,telas,abc
+OS-2026-102,OS,2026-11-03,P-002,Taller Corte C,corte,-500
+OS-2026-103,OS,2026-11-04,P-999,Taller Confección D,confeccion,3000
+OS-2026-104,OS,2026-11-05,P-003,Lavandería G,lavado,800
+OC-2026-105,OC,2026-11-06,P-004,Avíos Proveedor B,avios,
+OX-2026-106,OX,2026-11-07,P-005,Taller Acabados F,acabado,600
+OS-2026-107,OS,2026-11-08,P-005,Taller Serigrafía E,aplicaciones,2650
